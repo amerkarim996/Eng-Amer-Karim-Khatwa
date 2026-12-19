@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eng Amer Karim — Khatwa | خطوة: مراجعة بالتكرار المتباعد</title>
+<meta name="description" content="Khatwa من Eng Amer Karim: موقع مراجعة كامل — أضف موضوعاتك، وكل يوم يقولك تراجع إيه بالظبط بالتكرار المتباعد.">
+<style>
+:root{--bg:#050c0a;--panel:rgba(14,28,24,.84);--line:rgba(140,210,180,.2);--ink:#e8f6ef;--dim:#8fb3a4;--mint:#4ee0a8;--gold:#ffd08a;--blue:#8fc8ff}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:#050c0a;color:var(--ink);font-family:"Segoe UI",Tahoma,system-ui,sans-serif;line-height:1.7;overflow-x:hidden}
+#bg{position:fixed;inset:0;width:100%;height:100%;z-index:0}
+.shell{position:relative;z-index:1;min-height:100vh;display:flex;flex-direction:column}
+header{position:sticky;top:0;z-index:20;background:rgba(5,12,10,.84);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.bar{max-width:1000px;margin:0 auto;padding:10px 16px;display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.brand{display:flex;gap:10px;align-items:center;min-width:0}
+.logo{width:34px;height:34px;border-radius:11px;background:linear-gradient(135deg,var(--mint),#2b8f6c);display:grid;place-items:center;color:#04140e;font-weight:800;flex:none}
+h1{font-size:15.5px;margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tag{font-size:11.5px;color:var(--dim)}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav button{background:transparent;border:1px solid transparent;color:var(--dim);padding:7px 12px;border-radius:999px;font-size:13px;cursor:pointer;font-family:inherit}
+nav button.on{color:#04140e;background:linear-gradient(135deg,var(--mint),#2b8f6c);font-weight:800}
+nav button:hover{color:var(--ink)}
+main{flex:1;max-width:1000px;margin:0 auto;padding:16px;width:100%}
+section{display:none;animation:f .4s ease}
+section.on{display:block}
+@keyframes f{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+h2{font-size:21px;margin:6px 0 4px}
+.lead{color:var(--dim);font-size:13.5px;margin:0 0 12px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:14px;backdrop-filter:blur(10px)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:820px){.grid2{grid-template-columns:1fr}}
+.stage{position:relative;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:radial-gradient(ellipse at 50% 110%,rgba(78,224,168,.16),rgba(5,12,10,.95) 65%);height:180px;margin-bottom:14px}
+#path{display:block;width:100%;height:100%}
+.stage .cap{position:absolute;bottom:6px;inset-inline:12px;font-size:11.5px;color:var(--dim);text-align:center}
+label{display:block;font-size:12px;color:var(--dim);margin:9px 0 4px}
+input,select,textarea{width:100%;background:rgba(6,20,16,.9);border:1px solid var(--line);color:var(--ink);border-radius:10px;padding:9px;font-size:14px;font-family:inherit}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--mint)}
+button.go{width:100%;margin-top:12px;padding:12px;border:0;border-radius:12px;background:linear-gradient(135deg,var(--mint),#2b8f6c);color:#04140e;font-weight:800;font-size:15px;cursor:pointer;font-family:inherit}
+.q{border:1px solid var(--line);background:rgba(6,20,16,.75);border-radius:14px;padding:12px;margin-bottom:9px}
+.q .t{font-weight:700;font-size:15px}
+.q .m{font-size:11.5px;color:var(--dim)}
+.rate{display:flex;gap:6px;margin-top:9px}
+.rate button{flex:1;padding:8px 4px;border-radius:9px;border:1px solid var(--line);background:rgba(6,20,16,.9);color:var(--ink);font-size:12px;cursor:pointer;font-family:inherit}
+.rate button:hover{border-color:var(--mint);color:var(--mint)}
+.kv{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.kv div{flex:1;min-width:84px;background:rgba(6,20,16,.7);border:1px solid var(--line);border-radius:12px;padding:8px;text-align:center}
+.kv b{display:block;font-size:17px;color:var(--gold)}
+.kv span{font-size:10px;color:var(--dim)}
+table{width:100%;border-collapse:collapse;font-size:12.5px}
+th,td{padding:6px 5px;border-bottom:1px solid var(--line);text-align:right}
+th{font-size:11px;color:var(--dim)}
+.pill{display:inline-block;padding:1px 8px;border-radius:999px;font-size:10.5px;border:1px solid var(--line);color:var(--dim)}
+.pill.due{color:var(--gold);border-color:var(--gold)}
+.pill.ok{color:var(--mint);border-color:var(--mint)}
+.chart{display:flex;gap:5px;align-items:flex-end;height:90px;margin-top:8px}
+.chart div{flex:1;background:linear-gradient(180deg,var(--blue),#2a5f8f);border-radius:4px 4px 0 0;min-height:3px}
+.mini{background:transparent;border:1px solid var(--line);color:var(--dim);border-radius:9px;padding:5px 10px;font-size:11.5px;cursor:pointer;font-family:inherit}
+.mini:hover{color:var(--mint);border-color:var(--mint)}
+.empty{color:var(--dim);font-size:12.5px;text-align:center;padding:16px;border:1px dashed var(--line);border-radius:12px}
+footer{position:relative;z-index:1;border-top:1px solid var(--line);padding:14px;text-align:center;color:var(--dim);font-size:12px}
+</style>
+</head>
+<body>
+<canvas id="bg"></canvas>
+<div class="shell">
+<header>
+  <div class="bar">
+    <div class="brand"><div class="logo">AK</div><div style="min-width:0"><h1>Eng Amer Karim — Khatwa</h1><div class="tag">خطوة · مراجعة بالتكرار المتباعد</div></div></div>
+    <nav id="nav">
+      <button data-s="today" class="on">اليوم</button>
+      <button data-s="add">أضف موضوع</button>
+      <button data-s="stats">إحصاءات</button>
+      <button data-s="about">عن الموقع</button>
+    </nav>
+  </div>
+</header>
+<main>
+  <section id="s-today" class="on">
+    <h2>قائمة اليوم</h2>
+    <p class="lead">دي الموضوعات المستحقة النهاردة. قيّم كل واحد، والموقع يحدد ميعاد المراجعة الجاي لوحده.</p>
+    <div class="stage"><canvas id="path"></canvas><div class="cap" id="cap">كل نقطة موضوع — وكل ما تراجع، النقطة بتنور.</div></div>
+    <div class="grid2">
+      <div class="card"><div id="queue"></div></div>
+      <div class="card">
+        <h2 style="font-size:15px;margin-top:0">إزاي بتشتغل</h2>
+        <p class="lead" style="margin-bottom:8px">الخوارزمية SM-2: لو قلت «مش فاكره» الموضوع يرجع تاني بعد ١٠ دقايق، ولو «كويس» الميعاد بيبعد تدريجياً (١ يوم، ٣ أيام، وبعد كده حسب صعوبته عندك).</p>
+        <p class="lead" style="margin-bottom:0">الهدف إنك تراجع الحاجة قبل ما تنساها بالظبط، مش كل حاجة كل يوم.</p>
+        <div class="kv">
+          <div><b id="kDue">0</b><span>مستحق</span></div>
+          <div><b id="kDone">0</b><span>مراجعات اليوم</span></div>
+          <div><b id="kMaster">0</b><span>متمكن</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="s-add">
+    <h2>أضف موضوع</h2>
+    <p class="lead">اكتب الموضوع والمادة، أو الصق قائمة كاملة سطر لكل موضوع.</p>
+    <div class="grid2">
+      <div class="card">
+        <label>الموضوع</label>
+        <input id="tt" placeholder="مثال: الحركة في خط مستقيم">
+        <label>المادة</label>
+        <select id="subj"><option>فيزياء</option><option>كيمياء</option><option>أحياء</option><option>رياضيات</option><option>عربي</option><option>إنجليزي</option><option>أخرى</option></select>
+        <button class="go" id="add">أضف</button>
+        <div style="font-size:12px;color:var(--dim);margin-top:8px" id="msg"></div>
+      </div>
+      <div class="card">
+        <label>قائمة مواضيع (سطر لكل موضوع)</label>
+        <textarea id="bulk" rows="7" placeholder="موضوع 1&#10;موضوع 2&#10;موضوع 3"></textarea>
+        <button class="mini" id="addbulk" style="margin-top:8px">أضف القائمة</button>
+        <button class="mini" id="exp">تصدير</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="s-stats">
+    <h2>إحصاءات</h2>
+    <p class="lead">توقّع المراجعات في الـ14 يوم القادمة، وكل موضوعاتك.</p>
+    <div class="grid2">
+      <div class="card">
+        <div class="chart" id="chart"></div>
+        <div style="display:flex;gap:5px;font-size:9.5px;color:var(--dim);margin-top:3px" id="axis"></div>
+        <div class="kv">
+          <div><b id="sStreak">0</b><span>أيام متتابعة</span></div>
+          <div><b id="sAll">0</b><span>موضوع</span></div>
+        </div>
+      </div>
+      <div class="card">
+        <table><thead><tr><th>الموضوع</th><th>المادة</th><th>الحالة</th><th>المراجعة</th><th></th></tr></thead><tbody id="allbody"></tbody></table>
+      </div>
+    </div>
+  </section>
+
+  <section id="s-about">
+    <h2>عن الموقع</h2>
+    <p class="lead">خطوة: خطة مراجعة بتتظبط لوحدها.</p>
+    <div class="card">
+      <p style="margin-top:0">الفكرة إن الذاكرة بتنسى بسرعة في الأول وبعدين بتهدى، فالمفروض تراجع الحاجة بعد يوم، بعدين ٣ أيام، بعدين أسبوع... وكل مرة بتقيّم نفسك، الميعاد بيتظبط على صعوبتك انت مش على جدول ثابت.</p>
+      <p>المعادلة المستخدمة هي SM-2 (نفس اللي في أنكي): لكل موضوع معامل سهولة، وفاصل زمني، وعدد تكرارات. البيانات محفوظة على جهازك في localStorage.</p>
+      <p style="color:var(--dim);font-size:12.5px;margin-bottom:0">Eng Amer Karim — Khatwa</p>
+    </div>
+  </section>
+</main>
+<footer>Eng Amer Karim — Khatwa · بياناتك على جهازك بس.</footer>
+</div>
+<script>
+"use strict";
+var KEY="khatwa_v2", DAY=86400000;
+var topics=[], log=[];
+var nav=document.getElementById("nav");
+function show(n){
+  [].forEach.call(document.querySelectorAll("main section"),function(s){ s.classList.toggle("on",s.id==="s-"+n); });
+  [].forEach.call(nav.children,function(b){ b.classList.toggle("on",b.dataset.s===n); });
+  if(n==="stats") renderStats();
+  if(n==="today"){ sizePath(); renderQueue(); }
+  blip(520);
+}
+nav.onclick=function(e){ if(e.target.dataset.s) show(e.target.dataset.s); };
+
+var actx=null;
+function blip(f){ try{ if(!actx) actx=new (window.AudioContext||window.webkitAudioContext)();
+  if(actx.state==="suspended") actx.resume();
+  var o=actx.createOscillator(), g=actx.createGain(); o.type="sine"; o.frequency.value=f;
+  g.gain.setValueAtTime(.0001,actx.currentTime); g.gain.exponentialRampToValueAtTime(.045,actx.currentTime+.02);
+  g.gain.exponentialRampToValueAtTime(.0001,actx.currentTime+.7);
+  o.connect(g); g.connect(actx.destination); o.start(); o.stop(actx.currentTime+.75); }catch(e){} }
+
+/* background */
+var bg=document.getElementById("bg"), bx=bg.getContext("2d"), stars=[];
+function resizeBg(){ bg.width=innerWidth; bg.height=innerHeight; stars=[];
+  for(var i=0;i<60;i++) stars.push({x:Math.random()*bg.width,y:Math.random()*bg.height,r:Math.random()*1.4+.3,p:Math.random()*6.28,v:Math.random()*.2+.05}); }
+function drawBg(){
+  var g=bx.createLinearGradient(0,0,0,bg.height); g.addColorStop(0,"#050c0a"); g.addColorStop(1,"#08160f");
+  bx.fillStyle=g; bx.fillRect(0,0,bg.width,bg.height);
+  stars.forEach(function(s){
+    s.y-=s.v; s.p+=.012; if(s.y<-6){ s.y=bg.height+6; s.x=Math.random()*bg.width; }
+    bx.beginPath(); bx.arc(s.x+Math.sin(s.p)*9,s.y,s.r,0,7);
+    bx.fillStyle="rgba(78,224,168,"+(.05+.12*Math.abs(Math.sin(s.p))).toFixed(2)+")"; bx.fill();
+  });
+  requestAnimationFrame(drawBg);
+}
+
+/* path canvas */
+var pc=document.getElementById("path"), px=pc.getContext("2d");
+function sizePath(){ var r=pc.getBoundingClientRect(); pc.width=Math.max(300,Math.round(r.width)); pc.height=Math.max(140,Math.round(r.height)); }
+function drawPath(t){
+  var W=pc.width,H=pc.height;
+  px.clearRect(0,0,W,H);
+  var n=Math.max(1,topics.length), pad=26;
+  var step=(W-pad*2)/Math.max(1,n-1);
+  /* the path */
+  px.strokeStyle="rgba(78,224,168,.18)"; px.lineWidth=2; px.beginPath();
+  for(var i=0;i<n;i++){ var x=pad+i*step, y=H*0.62+Math.sin(i*0.9)*12; i?px.lineTo(x,y):px.moveTo(x,y); }
+  px.stroke();
+  topics.forEach(function(tp,i){
+    var x=pad+i*step, y=H*0.62+Math.sin(i*0.9)*12;
+    var due=tp.due<=Date.now();
+    var col=tp.interval>=21?"#4ee0a8":(due?"#ffd08a":"#8fc8ff");
+    var r=due?7+Math.sin(t/300+i)*1.6:5;
+    px.beginPath(); px.arc(x,y,r,0,7); px.fillStyle=col; px.globalAlpha=due?1:.75; px.fill(); px.globalAlpha=1;
+    if(due){ px.beginPath(); px.arc(x,y,r+6,0,7); px.strokeStyle="rgba(255,208,138,.35)"; px.lineWidth=1.5; px.stroke(); }
+  });
+  if(!topics.length){
+    px.fillStyle="rgba(143,179,164,.8)"; px.font="13px Segoe UI"; px.textAlign="center";
+    px.fillText("لسه مفيش موضوعات — أضف أول واحد", W/2, H*0.45);
+  }
+  requestAnimationFrame(drawPath);
+}
+
+/* data */
+function load(){ try{ var d=JSON.parse(localStorage.getItem(KEY)||"{}"); topics=d.topics||[]; log=d.log||[]; }catch(e){ topics=[]; log=[]; } }
+function save(){ try{ localStorage.setItem(KEY,JSON.stringify({topics:topics,log:log})); }catch(e){} }
+function todayStart(){ var d=new Date(); d.setHours(0,0,0,0); return d.getTime(); }
+function uid(){ return "t"+Math.random().toString(36).slice(2,9); }
+function fmtDate(ts){ return new Date(ts).toLocaleDateString("ar-EG",{day:"numeric",month:"short"}); }
+function addTopic(title,subject){
+  title=(title||"").trim(); if(!title) return false;
+  if(topics.some(function(t){return t.title===title;})) return false;
+  topics.push({id:uid(),title:title,subject:subject||"أخرى",ease:2.5,interval:0,reps:0,due:todayStart()});
+  return true;
+}
+function review(t,q){
+  if(q===0){ t.reps=0; t.ease=Math.max(1.3,t.ease-0.2); t.interval=0; t.due=Date.now()+10*60000; }
+  else{
+    t.ease=Math.max(1.3,t.ease+({1:-0.15,2:0,3:0.15}[q]));
+    if(t.reps===0) t.interval=1; else if(t.reps===1) t.interval=3;
+    else t.interval=Math.max(1,Math.round(t.interval*t.ease*(q===1?0.8:q===3?1.3:1)));
+    t.reps++; t.due=todayStart()+t.interval*DAY;
+  }
+  log.push({t:Date.now(),q:q});
+  if(log.length>4000) log=log.slice(-3500);
+}
+function streak(){
+  var set={}; log.forEach(function(l){ set[Math.floor(l.t/DAY)]=1; });
+  var d=Math.floor(Date.now()/DAY), n=0;
+  if(!set[d]) d--;
+  while(set[d]){ n++; d--; }
+  return n;
+}
+function renderQueue(){
+  var due=topics.filter(function(t){ return t.due<=Date.now(); }).sort(function(a,b){return a.due-b.due;});
+  var ts=todayStart(), done=log.filter(function(l){ return l.t>=ts; }).length;
+  document.getElementById("kDue").textContent=due.length;
+  document.getElementById("kDone").textContent=done;
+  document.getElementById("kMaster").textContent=topics.filter(function(t){return t.interval>=21;}).length;
+  var box=document.getElementById("queue");
+  if(!topics.length){ box.innerHTML='<div class="empty">لسه مفيش موضوعات. ابدأ من «أضف موضوع».</div>'; return; }
+  if(!due.length){
+    var nx=topics.slice().sort(function(a,b){return a.due-b.due;})[0];
+    box.innerHTML='<div class="empty">خلصت مراجعات اليوم ✔ — أقرب موضوع: <b>'+nx.title+'</b> في '+fmtDate(nx.due)+'.</div>';
+    return;
+  }
+  box.innerHTML="";
+  due.slice(0,10).forEach(function(t){
+    var d=document.createElement("div"); d.className="q";
+    d.innerHTML='<div class="t">'+t.title+'</div><div class="m">'+t.subject+' · تكرار '+(t.reps+1)+'</div>'+
+      '<div class="rate"><button data-id="'+t.id+'" data-q="0">مش فاكره</button><button data-id="'+t.id+'" data-q="1">صعب</button><button data-id="'+t.id+'" data-q="2">كويس</button><button data-id="'+t.id+'" data-q="3">سهل</button></div>';
+    box.appendChild(d);
+  });
+  [].forEach.call(box.querySelectorAll("button"),function(b){
+    b.onclick=function(){
+      var t=topics.filter(function(x){return x.id===b.dataset.id;})[0];
+      if(!t) return;
+      review(t,parseInt(b.dataset.q,10)); save(); renderQueue(); blip(660);
+    };
+  });
+}
+function renderStats(){
+  document.getElementById("sStreak").textContent=streak();
+  document.getElementById("sAll").textContent=topics.length;
+  var counts=[]; for(var i=0;i<14;i++) counts.push(0);
+  topics.forEach(function(t){ var dd=Math.floor((t.due-todayStart())/DAY); if(dd<0) dd=0; if(dd<14) counts[dd]++; });
+  var max=Math.max(1,Math.max.apply(null,counts));
+  var ch=document.getElementById("chart"); ch.innerHTML="";
+  counts.forEach(function(c){ var d=document.createElement("div"); d.style.height=Math.round(c/max*80)+4+"px"; d.title=c+" مراجعة"; ch.appendChild(d); });
+  var ax=document.getElementById("axis"); ax.innerHTML="";
+  for(var j=0;j<14;j++){ var s=document.createElement("span"); s.style.flex="1"; s.style.textAlign="center"; s.textContent=j; ax.appendChild(s); }
+  var tb=document.getElementById("allbody"); tb.innerHTML="";
+  if(!topics.length){ tb.innerHTML='<tr><td colspan="5" class="empty">مفيش موضوعات.</td></tr>'; return; }
+  topics.slice().sort(function(a,b){return a.due-b.due;}).forEach(function(t){
+    var tr=document.createElement("tr");
+    var due=t.due<=Date.now();
+    tr.innerHTML="<td>"+t.title+"</td><td style='font-size:11px;color:var(--dim)'>"+t.subject+"</td>"+
+      "<td>"+(t.interval>=21?'<span class="pill ok">متمكن</span>':(due?'<span class="pill due">مستحق</span>':'<span class="pill">قادم</span>'))+"</td>"+
+      "<td style='font-size:11px'>"+fmtDate(t.due)+"</td><td><button class='mini' data-del='"+t.id+"'>حذف</button></td>";
+    tb.appendChild(tr);
+  });
+  [].forEach.call(tb.querySelectorAll("button"),function(b){
+    b.onclick=function(){ topics=topics.filter(function(t){return t.id!==b.dataset.del;}); save(); renderStats(); };
+  });
+}
+document.getElementById("add").onclick=function(){
+  var v=document.getElementById("tt").value, msg=document.getElementById("msg");
+  if(addTopic(v,document.getElementById("subj").value)){ document.getElementById("tt").value=""; msg.textContent="اتضاف."; save(); renderQueue(); }
+  else msg.textContent="الموضوع موجود بالفعل أو فاضي.";
+};
+document.getElementById("addbulk").onclick=function(){
+  var n=0;
+  document.getElementById("bulk").value.split("\n").forEach(function(l){ if(addTopic(l,document.getElementById("subj").value)) n++; });
+  document.getElementById("bulk").value=""; document.getElementById("msg").textContent="اتضاف "+n+" موضوع.";
+  save(); renderQueue();
+};
+document.getElementById("exp").onclick=function(){
+  var blob=new Blob([JSON.stringify({topics:topics,log:log},null,2)],{type:"application/json"});
+  var a=document.createElement("a"); a.href=URL.createObjectURL(blob); a.download="khatwa.json"; a.click(); URL.revokeObjectURL(a.href);
+};
+load(); resizeBg(); drawBg(); sizePath(); drawPath(0); renderQueue();
+addEventListener("resize",function(){ resizeBg(); sizePath(); });
+</script>
+</body>
+</html>
